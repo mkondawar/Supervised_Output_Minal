@@ -50,7 +50,8 @@ Graph-Fraud-Detection-AI/
 Open a terminal and run:
 
 ```bash
-git clone <url.git>
+##git clone <url.git>
+git clone https://github.com/sheetal0101/fraudRingDetection.git
 cd FraudRing-Detection
 ```
 
