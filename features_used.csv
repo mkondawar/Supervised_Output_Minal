@@ -1,0 +1,12 @@
+feature,group
+age,customer attribute
+nationality,customer attribute
+occupation,customer attribute
+account_age_days,customer attribute
+txn_count,transaction
+txn_sum,transaction
+txn_mean,transaction
+txn_max,transaction
+txn_std,transaction
+n_other_customers_same_device,device/IP relationship
+n_other_customers_same_ip,device/IP relationship

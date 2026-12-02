@@ -1,0 +1,2 @@
+Model,Threshold,Precision,Recall,F1,ROC-AUC,PR-AUC
+ANN,0.948,0.9836,0.9836,0.9836,0.9998,0.9947
